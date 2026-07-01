@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS256",
+      "kid": "hunter-loadtest-1",
+      "n": "zjtzptPCkUjAkFVDr2AENcIPPzqY3eFSGkUNnJWnV3pD5AtRLlmOkDDqjdVRMlVzw8M7ArwDiZ6yaJa9-k1ohdPfOIlslUB4adL-WyYCgW56ho7FVIoGejdeXWi4Y5Dmjq0fJcA9CjS0SnmJV6u3AEpKCL9LAJDjoeQwZ21h23IK81yu42s-UOeoLbhVuY4v7XKWCTIsC507cjIcdaCLd0rGl3pbRwkXO1t81X3jUqrIttL_FCvaPv3jTlIUFGZHK0RcpPx34VtysytPJrs3xj7r6lER5g0Igd5BfVugfU8h9yGr7ySbZZD83KnffHWtr_x7SNxvitIIxvK56wUIjw",
+      "e": "AQAB"
+    }
+  ]
+}
